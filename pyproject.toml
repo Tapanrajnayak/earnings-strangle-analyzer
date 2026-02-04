@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "earnings-strangle-analyzer"
+version = "1.0.0"
+description = "Earnings-based strangle options strategy analyzer"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Tapan Nayak", email = "nayaktapan37@yahoo.com"}
+]
+keywords = [
+    "options",
+    "strangle",
+    "earnings",
+    "trading",
+    "finance",
+    "volatility",
+    "greeks",
+    "monte-carlo"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment"
+]
+
+dependencies = [
+    "options-core",
+    "numpy>=1.20.0",
+    "pandas>=1.3.0",
+    "scipy>=1.7.0",
+    "yfinance>=0.2.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=3.0.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/Tapanrajnayak/earnings-strangle-analyzer"
+Repository = "https://github.com/Tapanrajnayak/earnings-strangle-analyzer"
+"Bug Tracker" = "https://github.com/Tapanrajnayak/earnings-strangle-analyzer/issues"
+
+[project.scripts]
+esa = "cli:main"
+
+[tool.setuptools]
+packages = ["esa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
