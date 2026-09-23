@@ -19,6 +19,6 @@ def main():
     results = analyzer.analyze_all()
     analyzer.print_summary(results)
 
-
+# main
 if __name__ == "__main__":
     main()
